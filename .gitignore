@@ -1,0 +1,14 @@
+# Arquivos gerados pela compilacao
+out/
+*.class
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Arquivos temporarios do Word
+~$*
