@@ -1,5 +1,4 @@
-# Biblioteca Digital
-
+# Biblioteca Digital - EasyTech
 Projeto A3 – Algoritmos e Programação (Java) – 2026.2
 
 ## Objetivo do projeto
@@ -75,25 +74,48 @@ O controle é feito de duas formas: (1) cada perfil abre **um menu diferente**; 
 ## Requisitos para execução
 
 - JDK 17 ou superior instalado (comando `javac -version` deve funcionar).
-- Terminal (Prompt de Comando, PowerShell ou similar).
+- Terminal (Prompt de Comando, PowerShell, Terminal do Linux ou similar).
 
 ## Passo a passo para compilar e executar
 
-### Opção 1 – Windows (mais fácil)
+### Opção 1 – Windows
 
-Dê dois cliques em `rodar.bat` ou, no terminal, dentro da pasta do projeto:
+Dê dois cliques em `rodar.bat` ou, no Prompt de Comando, dentro da pasta do projeto:
 
 ```
 rodar.bat
 ```
 
-### Opção 2 – Manualmente (qualquer sistema)
+No PowerShell, use `.\rodar.bat`. Os arquivos compilados vão para a pasta `saida/`.
 
-Na pasta do projeto:
+### Opção 2 – Linux
+
+No terminal, dentro da pasta do projeto, dê permissão de execução ao script (só é preciso fazer isso uma vez):
+
+```bash
+chmod +x run.sh
+```
+
+Depois, para compilar e executar:
+
+```bash
+./run.sh
+```
+
+O script compila o código para a pasta `saida/` e inicia o sistema. Se a compilação falhar, o programa não é executado.
+
+### Opção 3 – Manualmente (qualquer sistema)
+
+Na pasta do projeto, compile:
 
 ```
-javac -d out src/biblioteca/*.java
-java -cp out biblioteca.Main
+javac -encoding UTF-8 -d saida src/biblioteca/*.java
+```
+
+Depois, execute:
+
+```
+java -cp saida biblioteca.Main
 ```
 
 ## Contas para demonstrar os perfis
@@ -104,11 +126,6 @@ java -cp out biblioteca.Main
 | Bibliotecário | biblio@biblioteca.com | biblio123 |
 | Leitor | leitor@biblioteca.com | leitor123 |
 
-### Roteiro sugerido de demonstração
-
-1. Entrar como **Leitor**: pesquisar um livro, favoritar, ver favoritos. Tentar achar uma opção de cadastro de livro (não existe).
-2. Entrar como **Bibliotecário**: cadastrar um livro e uma categoria; tentar excluir uma categoria com livros (bloqueado). Não há opção de usuários.
-3. Entrar como **Administrador**: cadastrar um usuário, desativá-lo, tentar logar com ele (bloqueado), tentar excluir a si mesmo (bloqueado), ver o relatório.
 
 ## Estrutura geral das classes (pasta `src/biblioteca`)
 
